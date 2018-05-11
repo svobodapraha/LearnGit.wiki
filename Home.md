@@ -1,4 +1,4 @@
-Repozitář pro pokusy  
+# Repozitář pro pokusy  
 s git
 a pochopení funkce
 
